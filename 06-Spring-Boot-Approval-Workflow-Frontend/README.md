@@ -4,7 +4,7 @@
 
 | Component | Platform | URL |
 |-----------|----------|-----|
-| Frontend (React + Vite) | Vercel | https://java-fsd-exercise-zeta.vercel.app |
+| Frontend (React + Vite) | Vercel | https://approvalworkflow.vercel.app/ |
 | Backend (Spring Boot API) | Render | https://approval-workflow-jwt.onrender.com |
 
 ## Tech Stack
